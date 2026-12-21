@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "static-server"
+version = "1.0.0"
+description = "Zero-dependency static HTTP file server: directory listings, MIME types, range requests, ETag/304, optional gzip, path-traversal protection, CORS, CLI (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+static-server = "static_server.cli:main"
